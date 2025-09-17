@@ -1,4 +1,4 @@
-FROM openjdk:7
+FROM openjdk:17
 COPY . dockerdemo
 WORKDIR dockerdemo
 RUN javac HelloWorld.java
